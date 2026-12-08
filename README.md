@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="LightReplay：后台缓存最近一段画面和声音，按 Ctrl + Alt + F10 保存回放" width="880">
+  <img src="docs/images/hero.png" alt="LightReplay：几乎不占性能的游戏即时回放" width="880">
 </p>
 
 <p align="center">
