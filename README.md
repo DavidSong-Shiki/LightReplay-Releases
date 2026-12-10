@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/DavidSong-Shiki/LightReplay-Releases/releases/latest"><b>⬇ 下载最新版</b></a>
+  &nbsp;·&nbsp; <a href="https://gitee.com/zhengliang-song/LightReplay-Releases/releases">国内镜像（Gitee）</a>
   &nbsp;·&nbsp; 安装包 2.4 MB &nbsp;·&nbsp; Windows 10 / 11 x64 &nbsp;·&nbsp; NVIDIA 显卡 &nbsp;·&nbsp; 免费、离线、不上传
 </p>
 
@@ -52,11 +53,11 @@ LightReplay 是 Windows 上的即时重放工具。它在后台一直保留最�
 | **自己恢复** | 切全屏、改分辨率、显卡驱动重置、耳机拔插后自动重新接上，不用重开软件 |
 | **安静的反馈** | 保存成功响一声“叮咚”，托盘图标显示正在捕获 / 已停止 / 正在恢复 |
 | **安全的自动更新** | 下载后校验签名和 SHA-256 才安装 |
-| **完全本地** | 不需要账号，不上传录像或日志；只在检查更新时连接 GitHub |
+| **完全本地** | 不需要账号，不上传录像或日志；只在检查更新时连接 GitHub（连不上时改连 Gitee 镜像） |
 
 ## 快速开始
 
-1. 到 [最新版本](https://github.com/DavidSong-Shiki/LightReplay-Releases/releases/latest) 下载 `LightReplay-<版本>-Setup.exe`，运行安装。只为当前用户安装，不需要管理员权限。
+1. 到 [最新版本](https://github.com/DavidSong-Shiki/LightReplay-Releases/releases/latest) 下载 `LightReplay-<版本>-Setup.exe`，运行安装。GitHub 打不开的话用 [Gitee 镜像](https://gitee.com/zhengliang-song/LightReplay-Releases/releases)，安装包相同。只为当前用户安装，不需要管理员权限。
 2. 从开始菜单打开 LightReplay。它会自动开始捕获，然后最小化到托盘也会继续工作。
 3. 玩游戏时，按 **Ctrl + Alt + F10** 保存最近一段。听到“叮咚”一声就存好了。
 
@@ -114,7 +115,7 @@ LightReplay 是 Windows 上的即时重放工具。它在后台一直保留最�
 
 ## 更新
 
-每次启动都会检查新版本。有更新时点通知、托盘菜单或“偏好 → 系统”里的按钮，软件会自动下载，校验签名和 SHA-256，然后安装并重启。
+每次启动都会检查新版本，连不上 GitHub 时自动改用 Gitee 镜像。有更新时点通知、托盘菜单或“偏好 → 系统”里的按钮，软件会自动下载，校验签名和 SHA-256，然后安装并重启。
 
 > [!IMPORTANT]
 > 更新和从托盘退出都会丢掉还没保存的回放。想留下的片段，请先保存。
@@ -160,6 +161,6 @@ Get-FileHash .\LightReplay-<版本>-Setup.exe -Algorithm SHA256
 | 日志 | `%LOCALAPPDATA%\LightReplay\LightReplay.log` |
 | 磁盘缓存 | `%LOCALAPPDATA%\LightReplay\ReplayCache` |
 
-录像和日志只存在你的电脑上。软件只在检查更新时连接 GitHub，不上传任何录像或日志，不读取游戏内存，也不修改游戏文件。开机自启动默认关闭。
+录像和日志只存在你的电脑上。软件只在检查更新时连接 GitHub（连不上时改连 Gitee 镜像），不上传任何录像或日志，不读取游戏内存，也不修改游戏文件。开机自启动默认关闭。
 
 遇到问题时，可以在“偏好 → 系统”里点“导出诊断日志”。它会在下载文件夹生成一个 ZIP，里面有日志、崩溃记录和显卡驱动信息，发不发给开发者由你决定。
